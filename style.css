@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.form-container {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.box {
+  width: 200px;
+  height: 100px;
+  background-color: lightblue;
+  margin: 20px auto;
+  line-height: 100px;
+  color: #000;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
